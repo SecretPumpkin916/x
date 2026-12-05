@@ -2,6 +2,8 @@
 
 **One command to boot the Malus/Maluk system.**
 
+License: GPL-3.0-only. See [LICENSE](LICENSE).
+
 ```sh
 ./x run
 ```
